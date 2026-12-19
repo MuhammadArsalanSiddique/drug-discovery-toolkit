@@ -1,0 +1,6 @@
+# Optional: enables the scikit-learn ML scorer.
+# Without it, the toolkit uses the clearly labelled rule-based fallback.
+scikit-learn>=1.3
+
+
+
