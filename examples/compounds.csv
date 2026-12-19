@@ -1,0 +1,7 @@
+name,smiles,formula,logp,hbd,hba
+Aspirin,CC(=O)Oc1ccccc1C(=O)O,C9H8O4,1.19,1,4
+Caffeine,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,C8H10N4O2,-0.07,0,6
+Ibuprofen,CC(C)Cc1ccc(C(C)C(=O)O)cc1,C13H18O2,3.50,1,2
+Glucose,C(C1C(C(C(C(O1)O)O)O)O)O,C6H12O6,-3.24,5,6
+DemoGreasy,,C28H40O2,7.10,1,2
+DemoLargeMolecule,,C35H50N5O12,6.20,6,12
